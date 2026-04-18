@@ -4,60 +4,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>my-portfolio-page</title>
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
 </head>
+<style>
+    p {
+        color: blue;
+    }
+</style>
 
 <body>
     <header>
-        <div>
-            <h1>my-portfolio-page</h1>
-            <h2>Natiq Babayev</h2>
-        </div>
-        <nav>
-            <ul>
-                <li><a href="https://www.youtube.com/">Youtube</a></li>
-                <li><a href="https://turbo.az/">Turbo.az</a></li>
-                <li><a href="https://alievsspace.com/">ALIEVSSpace MMC</a></li>
-            </ul>
-        </nav>
+        <h1 style="color: red;">Html css</h1>
+        <p>Html və css yoxlama</p>
+        <p class="external-p">External CSS</p>
     </header>
     <main>
         <section>
-            <h2>Natiq Babayev</h2>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero, molestias?</p>
-            <img style="width: 200px;" src="./image/download (1).jpg" alt="">
-        </section>
-        <section>
-            <table border="1px solid">
-                <tr>
-                    <th>Lahiyə 1</th>
-                    <th>Lahiyə 2</th>
-                </tr>
-                <tr>
-                    <td>
-                        About page me
-                    </td>
-                    <td>
-                        my-portfolio-page
-                    </td>
-                </tr>
-            </table>
-        </section>
-        <section>
-            <form action="">
-                <input type="text" placeholder="Ad, Soyad"><br>
-                <input type="email" placeholder="Email qeyd edin"><br>
-                <input type="password" placeholder="Şifrəni daxil et"><br>
-                <input type="tel" placeholder="+994 (XX) XXX-XX-XX" pattern="(\+994|0)[0-9]{2}[0-9]{3}[0-9]{2}[0-9]{2}" required><br>
-                <button type="submit">Gödər</button>
-            </form>
+            <div >
+                <img style="width: 200px;" src="image/download (1).jpg" alt="">
+            </div>
+            <div>
+                <p style="font-size: 30px;">Ну, Заяц, ну, погоди!</p>
+                <video style="width: 300px;" controls>
+                    <source src="vidio/oEp6fADHMQEBiFRppmtEIQcEgI4cBzaEDGeEEN.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/eo0X8KVyP4o?si=H7YJ8NC2epRWdMMG"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
         </section>
     </main>
-    <footer>
-        <p>
-            <b>THE END</b>
-        </p>
-    </footer>
+
 </body>
 
 </html>
